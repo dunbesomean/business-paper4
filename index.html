@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Paper 4 bullet practice</title>
+<meta name="claude:search" content="Interactive exam practice for Cambridge A Level Business 9609 Paper 4. Ten short case studies, two for each of five topics, each with a 20-mark question. The student types one bullet in each box of the essay structure, then compares it with a model bullet and marks it as hit or missed. Plum and white study tool, also an essay planner or self-marking worksheet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#190a12);--ink:light-dark(#1c1418,#f6eaf0);--soft:light-dark(#65525b,#c6aab8);--plum:light-dark(#9c1c55,#ff9cc4);--field:light-dark(#8a184b,#5c1034);--pink:light-dark(#fcebf3,#2c1420);--line:light-dark(#e6cfda,#533040);--good:light-dark(#0b6b4f,#7fe0bd);--goodbg:light-dark(#dff5ec,#12382c);--bad:light-dark(#a33a00,#ffb48a);--badbg:light-dark(#ffe9dc,#43210f);--same:light-dark(#ffe27a,#6d5200)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}button,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:8px 16px;font-weight:600}
+button.main{background:var(--field);color:#fff;border-color:var(--field)}
+:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--field);color:#fff;padding:28px max(4vw,16px) 24px}
+header>*{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+header p{margin-top:10px}
+#pick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:22px}
+#pick h2{font-size:14px;font-weight:600;margin-bottom:8px;line-height:1.3}
+#pick button{display:block;width:100%;text-align:left;margin-bottom:8px;background:#fff;color:#4a0d29;border:2px solid #fff;padding:8px 12px;line-height:1.3}
+#pick button small{display:block;font-weight:500;font-size:13px}
+#pick button[aria-current=true]{background:#ffd3e5;border-color:#ffd3e5;box-shadow:0 0 0 3px #ffffff80}
+#pick button:focus-visible{outline-color:#fff}
+@media(max-width:820px){#pick{grid-template-columns:repeat(2,minmax(0,1fr))}#pick>div{display:contents}#pick h2{grid-column:1/-1;margin:4px 0 -8px}#pick button{margin:0}#pick{gap:10px}}
+</style>
+<header>
+<h1>Paper 4 bullet practice</h1>
+<p>Read a case, type one short bullet in each box, then check it against the model. Any two elements can score, so yours don’t have to match.<br>After checking, yellow shows words you also used. Mark “Hit” if your bullet has the same idea, even in different words.</p>
+<nav id="pick" aria-label="Choose a case"></nav>
+</header>
+<style>
+main{max-width:1240px;margin:auto;padding:28px max(4vw,16px) 120px;display:grid;gap:32px}
+#q{font-size:clamp(20px,2.4vw,26px);line-height:1.25;font-weight:700;margin-top:4px}
+#case .who{color:var(--soft)}
+#case summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px}
+#story{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px 14px;margin:0}
+#story dt{font-weight:700;color:var(--plum)}#story dd{margin:0}
+.scroll{overflow-x:auto;margin-top:18px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead th{background:var(--pink)}tbody th{font-weight:600}
+.made{font-size:13px;color:var(--soft);margin-top:12px}
+@media(min-width:1040px){main{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}#case{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;padding-right:10px}}
+@media(max-width:480px){#story{grid-template-columns:1fr;gap:2px}#story dd{margin-bottom:10px}}
+.sec{background:var(--pink);border-radius:14px;padding:18px;margin-bottom:18px}
+.sec h3{font-size:20px;line-height:1.2;color:var(--plum)}
+.sec>.top{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+.sec .cnt{font-weight:600;font-size:14px}
+.box{display:grid;grid-template-columns:142px minmax(0,1fr);gap:4px 14px;padding:9px 0}
+.box label{font-weight:700;padding-top:10px;line-height:1.3}
+.box label small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.box.but{border-top:1px solid var(--line);margin-top:8px;padding-top:16px}
+textarea{display:block;width:100%;min-height:46px;resize:vertical;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:10px 12px;font-size:16px;line-height:1.4;field-sizing:content}
+.ans{grid-column:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;border-radius:8px;padding:10px 12px;background:var(--bg)}
+.ans.y{background:var(--goodbg)}.ans.n{background:var(--badbg)}
+.ans mark{background:var(--same);color:inherit;border-radius:3px;padding:0 2px}
+.tick{display:flex;gap:6px}.tick button{padding:6px 12px;font-size:14px}
+.tick button[aria-pressed=true].yes{background:var(--good);color:var(--bg);border-color:var(--good)}
+.tick button[aria-pressed=true].no{background:var(--bad);color:var(--bg);border-color:var(--bad)}
+.fig{grid-column:1/-1;font-size:13px;color:var(--bad);font-weight:600}
+@media(max-width:620px){.box{grid-template-columns:1fr}.box label{padding-top:0}.ans{grid-column:1;grid-template-columns:1fr}.sec{padding:14px}}
+.cmp{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px;font-weight:600;font-size:14px}
+select{min-height:44px;max-width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px;font-size:16px}
+.note{font-size:14px;margin:0 0 8px}
+#res{border:2px solid var(--plum);border-radius:14px;padding:18px}
+#res h3{font-size:22px;line-height:1.2}#res .row{display:grid;grid-template-columns:minmax(110px,150px) 1fr 46px;gap:10px;align-items:center;margin-top:8px;font-size:15px}
+.bar{height:14px;background:var(--pink);border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;background:var(--plum)}
+#res ul{padding-left:20px;margin:6px 0 0}#res li{margin:6px 0}#res h4{margin:18px 0 0}
+#bar{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:10px max(4vw,16px) calc(10px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+#bar output{font-weight:700;margin-right:6px}
+@media(max-width:480px){#bar{gap:6px;padding-inline:8px}#bar button{padding:8px 9px;font-size:13px}#bar output{width:100%;text-align:center;margin:0}}
+</style>
+<main>
+<section id="case"></section>
+<section id="plan" aria-label="Your bullets"></section>
+</main>
+<div id="bar"><output id="score"></output><button class="main" id="all">Check everything</button><button id="copy">Copy my plan</button><button id="reset">Start again</button></div>
+<script>
+// Ten invented practice cases. el = three elements that would each score; each p has the seven boxes:
+// Point, This means that, Which leads to, However, This means that, Which leads to, So it seems.
+const CASES = [
+{ id:'velo', unit:0, cmd:'Evaluate', name:'VeloCity (VC)', what:'E-bike maker, public limited company',
+  q:'Evaluate the success of VC’s business strategy between 2021 and 2025.',
+  story:[
+    ['2021','VC sells one e-bike, only in Country A, for $1 500. A PEST analysis shows that the government gives buyers a $300 subsidy. The directors set an objective to double revenue to $60m by 2025.'],
+    ['2022','VC cuts its price by 10% to $1 350 and advertises heavily. Sales rise from 20 000 to 26 000 bikes.'],
+    ['2023','VC spends $8m entering Country B with the same bike. It forecasts sales of 8 000 but sells 3 000. Country B is hilly and buyers want a longer battery range. VC did little market research.'],
+    ['2024','Country A ends the subsidy with three months’ notice. VC has no contingency plan.'],
+    ['2025','VC launches the V2, a long-range e-bike, at $1 800. It sells 9 000 in its first year. Workers were not consulted about the new production line, the launch was five months late and labour turnover rose from 8% to 19%.']],
+  head:['','2021','2022','2023','2024','2025'],
+  rows:[['Revenue ($m)','30.0','35.1','40.5','33.8','45.9'],['Operating profit ($m)','3.6','3.5','1.6','(0.7)','4.6'],['Market share, Country A','12%','15%','16%','13%','17%']],
+  trap:'“Evaluate” means judge what happened. Don’t switch to telling VC what it should do next.',
+  intro:['Business strategy = a long-term plan for the whole business to reach its corporate objectives. Ansoff’s matrix sorts growth by new or existing products and markets, and shows the risk of each.',
+         'Partly successful: revenue grew and market share rose, but the objective of doubling revenue was missed.'],
+  el:[
+   {n:'Market penetration (2022 price cut)',p:[
+    'Market penetration sells more of an existing product in an existing market. It is the lowest-risk growth route in Ansoff’s matrix.',
+    'A "10%" price cut raised sales from "20 000" to "26 000" bikes, so demand was price elastic.',
+    'Revenue rose to "$35.1m" and market share from "12%" to "15%", giving VC a stronger brand in Country A.',
+    'A lower price cuts the profit margin on every bike, and sales leaned on a subsidy VC did not control.',
+    'Operating profit slipped from "$3.6m" to "$3.5m" even though 6 000 more bikes were sold.',
+    'When the "$300" subsidy ended, revenue fell to "$33.8m" and VC made a "$0.7m" loss.',
+    'Good for market share in the short term, but it did not build profit or protect VC from external change.']},
+   {n:'Market development (Country B, 2023)',p:[
+    'Market development takes an existing product into a new market. It spreads risk but needs good market research.',
+    'Country B gave VC a second source of sales, so it relied less on one country and one government’s policy.',
+    'It added 3 000 sales and helped revenue reach "$40.5m", a step towards the "$60m" objective.',
+    'VC did not adapt the bike to local needs: Country B is hilly and buyers wanted more battery range.',
+    'Only "3 000" of the forecast "8 000" bikes were sold, so the "$8m" cost was spread over few sales.',
+    'Operating profit fell to "$1.6m", leaving VC with less finance when the subsidy ended a year later.',
+    'The least successful element: the idea was sound, but poor research turned it into a costly mistake.']},
+   {n:'Product development (V2, 2025)',p:[
+    'Product development sells a new product to an existing market. It can create a USP and allow a higher price.',
+    'The long-range V2 sold for "$1 800", a third more than the old "$1 350" bike, and met a need seen in Country B.',
+    '"9 000" sales lifted revenue to "$45.9m" and operating profit to "$4.6m", the best year in the case.',
+    'The change was badly managed: workers were not consulted, so they resisted the new production line.',
+    'The launch was "five months" late, and labour turnover rose from "8%" to "19%".',
+    'Recruitment and training costs rise and skills are lost, which may harm V2 quality and future profit.',
+    'The most successful element, because it raised revenue and profit together, though HR problems threaten it.']}],
+  pick:[0,2],
+  over:['A strategy should work as a whole: each stage should build on the one before and lead to the corporate objective.',
+    'VC moved through three Ansoff routes in four years, learning in Country B what the V2 needed to offer.',
+    'Revenue grew by about half, from "$30.0m" to "$45.9m", and market share reached "17%".',
+    'The plan was reactive: there was no contingency plan for losing the subsidy and little research before Country B.',
+    'Profit swung from "$3.6m" to a "$0.7m" loss before recovering, so growth was unstable.',
+    'The "$60m" objective was missed by $14.1m, so the strategy failed its own target.',
+    'The parts improved over time but were not coordinated, so overall success was only partial.'],
+  con:['VC’s strategy was partly successful: the business is bigger and more profitable than in 2021, but it missed its main objective.',
+    'Entering Country B lost money at first, but it showed VC the need for longer range, which shaped the V2.',
+    'The V2 raised both revenue and profit, so VC finished with a stronger overall strategy than a price-led one.',
+    'Whether VC can cut the "19%" labour turnover. If skilled workers keep leaving, the V2’s success may not last.']},
+
+{ id:'harbour', unit:0, cmd:'Advise', name:'Harbour Foods (HF)', what:'Family-run tinned fish producer',
+  q:'Advise HF’s directors on a new business strategy for the next five years.',
+  story:[
+    ['History','HF has made tinned fish for 60 years. Family members take all main decisions. Employees have worked at HF for 17 years on average, and many dislike change.'],
+    ['Market','Sales of tinned fish fall by 2% a year. Sales of plant-based ready meals grow by 14% a year. Both are bought by the same supermarkets.'],
+    ['Pressure group','A pressure group says HF’s suppliers overfish. HF’s sales fell by 9% in six months. Sustainable fish certification would add 6% to HF’s fish costs.'],
+    ['Economy','The interest rate has risen from 4% to 7%. HF’s gearing is 55%. Annual revenue is $80m and 40% of it comes from exports. The home currency is appreciating.'],
+    ['Options','Option A: develop HF’s own plant-based range. Option B: take over GreenPot, a plant-based food company, using a loan. The finance director drew a decision tree.']],
+  head:['Option','Cost ($m)','Success ($m)','Failure ($m)','Expected value ($m)','Net gain ($m)'],
+  rows:[['A: own range','12','30 (0.6)','5 (0.4)','20','8'],['B: take over GreenPot','25','45 (0.7)','15 (0.3)','36','11']],
+  trap:'“Advise” needs a clear recommendation compared with the alternative, not a description of both.',
+  intro:['Business strategy = a long-term plan to reach corporate objectives. Strategic choice uses tools such as Ansoff’s matrix and decision trees to pick between options.',
+         'HF should develop its own plant-based range and certify its fish, not take over GreenPot.'],
+  el:[
+   {n:'Develop own plant-based range (Option A)',p:[
+    'Product development sells new products to existing customers, so HF can use relationships it already has.',
+    'HF can offer the range to the same supermarkets, in a market growing by "14%" rather than shrinking by "2%".',
+    'HF relies less on tinned fish, with an expected net gain of "$8m" for a cost of "$12m".',
+    'HF has no experience of plant-based food, and most of its skills are in fish.',
+    'There is a "0.4" chance of earning only "$5m", less than half of the "$12m" cost.',
+    'The probabilities are estimates by managers new to this market, so the "$8m" gain is uncertain.',
+    'Option A is worth doing: HF can afford the risk and it moves the business into a growing market.']},
+   {n:'Take over GreenPot (Option B)',p:[
+    'A takeover is external growth: HF would gain products, skills and a brand immediately.',
+    'GreenPot already knows plant-based food, so the chance of success is higher at "0.7".',
+    'The expected net gain is "$11m", $3m more than Option A, and HF enters the market faster.',
+    'It costs "$25m", paid for with a loan, when HF’s gearing is already "55%".',
+    'Interest at "7%" adds about $1.75m a year while HF’s sales have just fallen by "9%".',
+    'Profit and cash are squeezed, and a 60-year-old family culture may clash with GreenPot’s.',
+    'The higher expected value does not make up for the financial and culture risk, so HF should reject it.']},
+   {n:'Certify fish as sustainable (CSR)',p:[
+    'Corporate social responsibility means accepting duties to society beyond the law. It protects brand image.',
+    'Certification answers the pressure group’s claim that caused sales to fall by "9%" in six months.',
+    'Supermarkets keep stocking HF, protecting the "$80m" revenue that must fund any new range.',
+    'Certified fish adds "6%" to fish costs in a market where buyers may care most about price.',
+    'HF must accept a lower margin or raise its price, while its appreciating currency already makes exports dearer.',
+    'Export sales, "40%" of revenue, could fall if customers switch to cheaper rivals.',
+    'It is needed to protect today’s sales, but it cannot create growth in a shrinking market.']}],
+  pick:[0,2],
+  over:['A strategy must fit external influences and also the culture and finance inside the business.',
+    'Certified fish protects current cash flow, and that cash helps pay the "$12m" for the new range.',
+    'HF moves step by step from a market falling by "2%" to one growing by "14%", with a stronger brand.',
+    'Staff with "17 years" of service and family control may resist a new product and new ways of working.',
+    'Without consultation and training, production of the new range could be slow or poor quality.',
+    'Supermarkets could reject the range, bringing the "0.4" failure outcome closer.',
+    'The strategy fits HF well, but only if change is communicated early and managed carefully.'],
+  con:['HF should choose Option A and certify its fish, supported by a planned change programme.',
+    'Option B has a higher net gain of "$11m", but borrowing "$25m" at "7%" with gearing of "55%" risks HF’s survival.',
+    'It moves HF into a growing market at a cost it can carry, while protecting its present sales.',
+    'How reliable the probabilities are. If research showed success well below "0.6", HF should test a small range first.']},
+
+{ id:'parcelo', unit:1, cmd:'Evaluate', name:'Parcelo (PC)', what:'Parcel delivery company with 10 depots',
+  q:'Evaluate the effectiveness of PC’s human resource management (HRM) strategy between 2021 and 2025.',
+  story:[
+    ['2021','PC has 1 200 employees, all on permanent contracts. A new HR director sets an objective to cut labour cost per parcel from $2.40 to $2.00. She moves 700 drivers to zero-hours contracts.'],
+    ['2022','PC delayers from seven levels of hierarchy to four. The average span of control rises from 6 to 15. This saves $1.5m a year.'],
+    ['2023','PC introduces management by objectives (MBO). Depot managers set every driver a target of 120 parcels a day. Drivers are not asked for their views.'],
+    ['2024','Drivers strike for four days. A customer that gives PC 22% of its revenue leaves because of poor service.'],
+    ['2025','Two depots try a different approach: guaranteed hours, training and team meetings. In these depots labour turnover is 14% and 2% of parcels are late or damaged.']],
+  head:['','2021','2023','2025'],
+  rows:[['Labour cost per parcel','$2.40','$2.05','$2.10'],['Labour turnover','12%','31%','38%'],['Parcels per employee per day','88','104','97'],['Late or damaged parcels','3%','7%','8%'],['Operating profit ($m)','6.0','8.1','4.9']],
+  trap:'Hard HRM isn’t “bad” by itself. Judge it against PC’s objective and its results.',
+  intro:['HRM strategy = a long-term plan for managing employees to meet corporate objectives. Hard HRM treats workers as a resource to control at low cost; soft HRM treats them as an asset to develop.',
+         'Effective in the short term, ineffective in the long term: costs fell, but service and profit later got worse.'],
+  el:[
+   {n:'Zero-hours contracts (2021)',p:[
+    'Zero-hours contracts let a business pay workers only when they are needed, a typical hard HRM practice.',
+    '"700" of the "1 200" employees could be matched to daily parcel numbers, so PC paid for fewer idle hours.',
+    'Labour cost per parcel fell from "$2.40" to "$2.05", helping operating profit rise to "$8.1m" in 2023.',
+    'Unpredictable hours remove job security, which Herzberg calls a hygiene factor, so drivers became dissatisfied.',
+    'Labour turnover rose from "12%" to "38%", so PC kept recruiting and training new drivers.',
+    'Inexperienced drivers made more mistakes: late or damaged parcels rose from "3%" to "8%".',
+    'It cut costs quickly, but the savings were later lost through labour turnover and poor service.']},
+   {n:'Delayering (2022)',p:[
+    'Delayering removes levels of hierarchy, which shortens the chain of command and cuts management costs.',
+    'Moving from "seven" levels to "four" saved "$1.5m" a year and let messages reach depots faster.',
+    'Lower overheads helped operating profit rise from "$6.0m" to "$8.1m".',
+    'The span of control rose from "6" to "15", so each manager had far less time for each worker.',
+    'Problems with new zero-hours drivers were missed, and drivers had fewer chances of promotion.',
+    'Motivation and control weakened, adding to the "8%" of parcels that were late or damaged.',
+    'A sensible saving alone, but badly timed: PC removed managers just as its workforce became less experienced.']},
+   {n:'Management by objectives (2023)',p:[
+    'MBO breaks corporate objectives into agreed targets for each employee, so everyone works towards the same goal.',
+    'A clear target of "120" parcels a day linked each driver to the "$2.00" cost objective.',
+    'Parcels per employee rose from "88" to "104" a day, spreading labour cost over more parcels.',
+    'MBO works best when targets are agreed, but PC’s managers imposed them. Even the 2023 average of "104" was below "120".',
+    'Drivers rushed to reach an unrealistic number, putting speed before care.',
+    'Damage rose, drivers went on strike for "four days" and a customer worth "22%" of revenue left.',
+    'MBO was used as a control tool, not a motivator, so its early gain in productivity did not last.']}],
+  pick:[0,2],
+  over:['An HRM strategy is the combined effect of contracts, structure and targets, and it must support the corporate objective.',
+    'All three changes were hard HRM and pushed in the same direction: a lower labour cost per parcel.',
+    'By 2023 cost was "$2.05", close to the "$2.00" objective, and operating profit was "$8.1m".',
+    'Together they also removed security, support and involvement at the same time.',
+    'Labour turnover reached "38%" and a customer worth "22%" of revenue left because of poor service.',
+    'Operating profit fell to "$4.9m", below its 2021 level, and cost never reached "$2.00".',
+    'A consistent strategy, but the wrong fit for a business that competes on reliable delivery.'],
+  con:['PC’s HRM strategy was not effective overall, because it damaged the service that earns PC its revenue.',
+    'It cut labour cost and raised profit by 2023, but those gains had gone by 2025, when profit was only "$4.9m".',
+    'Poor service lost a customer worth "22%" of revenue, while the softer trial depots had just "2%" of parcels late or damaged.',
+    'What PC’s customers value most. If they cared only about low prices, the hard approach could have been more effective.']},
+
+{ id:'nimbus', unit:1, cmd:'Advise', name:'Nimbus Games (NG)', what:'Video-game studio, private limited company',
+  q:'Advise Lena on a human resource management (HRM) strategy to support NG’s growth.',
+  story:[
+    ['Business','Lena founded NG and makes every design decision herself. The company has 90 employees in Country C. It plans to open a studio in Country D and grow to 250 employees within two years.'],
+    ['Structure','NG has separate art, programming and marketing departments that rarely meet. Its last game was seven months late because art and programming worked from different plans.'],
+    ['People','Labour turnover is 27%. The industry average is 15%. NG pays 5% above the industry average. In exit interviews, 64% of leavers say they had no say in decisions and 21% mention pay.'],
+    ['Finance','NG has $2m a year to spend on HRM. Replacing one experienced programmer costs $40 000.']],
+  head:['HRM option','Cost per year','Comment from the HR manager'],
+  rows:[['Leadership coaching and delegation','$0.3m','Lena is unsure about giving up control'],['Matrix structure with project teams','$0.5m','Needs new team leaders and training'],['Training and flexible working','$0.9m','Most requested by employees'],['Pay rise of 10%','$1.1m','Quick and simple']],
+  trap:'Use the 64% and 21% figures: they show what the real cause of leaving is.',
+  intro:['HRM strategy = a long-term plan to manage and develop employees so that corporate objectives are met. Soft HRM sees employees as an asset to involve and train.',
+         'NG should use a soft HRM strategy, led by delegation and a matrix structure, not a pay rise.'],
+  el:[
+   {n:'Leadership: delegate decisions',p:[
+    'Contingency theories say the best leadership style depends on the situation. Skilled creative staff suit a democratic style.',
+    '"64%" of leavers had no say in decisions, so Lena’s autocratic style is a main cause of the "27%" labour turnover.',
+    'Delegation gives staff responsibility, a Herzberg motivator, so more stay and NG saves "$40 000" per programmer.',
+    'Lena’s control built NG, and she is "unsure" about giving it up.',
+    'If she keeps overruling people, staff will not trust the change and will stop sharing ideas.',
+    'The "$0.3m" is wasted and turnover stays near "27%" just as NG tries to recruit 160 people.',
+    'The most important element, because Lena cannot decide everything for "250" people in two countries.']},
+   {n:'Matrix structure with project teams',p:[
+    'A matrix structure brings people from different departments into project teams while they keep their specialist manager.',
+    'Artists and programmers would share one plan, fixing the cause of the "seven months" delay.',
+    'Games launch on time, so NG earns revenue earlier and can fund the Country D studio.',
+    'Each employee has two managers, who may want different things.',
+    'Staff in Countries C and D may be unsure whose instructions to follow, and meetings take up time.',
+    'Decisions slow down and accountability is unclear, so a new delay is possible.',
+    'It suits project work like games, as long as NG trains team leaders and sets clear roles.']},
+   {n:'Training and flexible working',p:[
+    'Soft HRM invests in training and flexible working to raise motivation and keep skills.',
+    'It is the option "most requested by employees", so workers are likely to value it, as Vroom’s theory requires.',
+    'Labour turnover could move towards the "15%" industry average, protecting game quality.',
+    'It costs "$0.9m" a year, almost half of the "$2m" budget.',
+    'Trained staff may be recruited by rivals, and home working makes teamwork between departments harder.',
+    'NG could pay for skills that rivals use, while communication problems get worse.',
+    'Useful support, but it does not fix the main complaint, which is having no say.']}],
+  pick:[0,1],
+  over:['An HRM strategy should join leadership, structure and development so that they support one corporate objective.',
+    'Delegation gives project teams real power, and the matrix structure gives them a clear place to use it.',
+    'Together they cost $0.8m, well inside the "$2m" budget, and support growth from "90" to "250" staff.',
+    'Changing leader behaviour, structure and country at the same time is a lot of change in "two years".',
+    'Staff may be confused and Lena may take back control when problems appear.',
+    'Labour turnover could rise before it falls, delaying the Country D studio.',
+    'The strategy is right for NG but should be phased: Country C first, then copied in Country D.'],
+  con:['Lena should adopt a soft HRM strategy: delegate first, then introduce project teams.',
+    'A "10%" pay rise is quick, but NG already pays "5%" above average and only "21%" of leavers mention pay.',
+    'It deals with the real cause of turnover, lack of involvement, which would grow worse with "250" employees.',
+    'Lena’s willingness to change. If she will not delegate, NG may need an experienced studio manager to lead Country D.']},
+
+{ id:'glowlab', unit:2, cmd:'Evaluate', name:'GlowLab (GL)', what:'Skincare brand from Country E',
+  q:'Evaluate the success of GL’s marketing strategy in Country F between 2023 and 2025.',
+  story:[
+    ['2022','GL’s home market in Country E is mature. The directors choose to enter Country F, where average income is 45% of the level in Country E. The objective is annual sales of $10m in Country F by 2025.'],
+    ['2023','GL uses a pan-global strategy: the same 100 ml cream, the same advertising and the same $40 price as at home. Its only research is an online survey of 200 people in the capital city. The cream is sold in department stores.'],
+    ['2024','GL cuts the price by 20% to $32. Units sold rise by 30%. The variable cost of each cream stays at $18.'],
+    ['2025','After interviewing 1 500 shoppers, GL launches a 30 ml pack at $15 (variable cost $8), sold through pharmacies, with local-language advertising. Promotion costs $2.0m in each year.']],
+  head:['Country F','2023','2024','2025'],
+  rows:[['100 ml units sold','100 000','130 000','120 000'],['30 ml units sold','–','–','240 000'],['Revenue ($m)','4.00','4.16','7.44'],['Total contribution ($m)','2.20','1.82','3.36'],['Contribution less promotion ($m)','0.20','(0.18)','1.36']],
+  trap:'The question says “marketing strategy”. Keep every paragraph about marketing, not the whole business.',
+  intro:['Marketing strategy = a long-term plan that coordinates the marketing mix to meet marketing objectives. A pan-global strategy uses one mix everywhere; local adaptation changes it for each market.',
+         'Unsuccessful at first, but far more successful once GL adapted. The $10m objective was still missed.'],
+  el:[
+   {n:'Pan-global entry (2023)',p:[
+    'A pan-global strategy sells one standard product in the same way in every country, giving economies of scale and one brand image.',
+    'Using the same cream and advertising meant GL avoided the cost of redesigning them for Country F.',
+    'It entered quickly, earned "$4.00m" and showed that some shoppers wanted the brand.',
+    'Country F is different: average income is only "45%" of Country E’s, yet the price stayed at "$40".',
+    'Most shoppers could not afford it, and a survey of "200" people in the capital did not reveal this.',
+    'Contribution less promotion was only "$0.20m", far from what the "$10m" objective needed.',
+    'Cheap and fast, but a poor fit for lower incomes, so it was not successful by itself.']},
+   {n:'Price cut (2024)',p:[
+    'Price elasticity of demand (PED) measures how demand responds to price. If demand is elastic, a price cut raises revenue.',
+    'A "20%" cut raised units by "30%", so PED was −1.5, and "30 000" more creams were sold.',
+    'Revenue rose from "$4.00m" to "$4.16m" and more shoppers tried the brand.',
+    'Higher revenue is not higher profit: contribution per cream fell from $22 to $14.',
+    'Total contribution fell from "$2.20m" to "$1.82m", less than the "$2.0m" spent on promotion.',
+    'GL made a "$0.18m" shortfall, and a lower price may weaken its premium image.',
+    'The price cut raised sales slightly but was a financial failure. Price was not the only problem.']},
+   {n:'Local adaptation (2025)',p:[
+    'Local adaptation changes the marketing mix to suit local incomes, tastes and shopping habits.',
+    'Interviews with "1 500" shoppers led to a "30 ml" pack at "$15", sold where people shop: pharmacies.',
+    '"240 000" small packs were sold and revenue rose to "$7.44m", with "$1.36m" left after promotion.',
+    'The small pack earns only $7 contribution, and some buyers switched from the large cream.',
+    'Sales of the 100 ml cream fell from "130 000" to "120 000", so part of the growth was taken from GL itself.',
+    'GL must sell twice as many small packs to match the contribution of one large cream.',
+    'The most successful element: it fitted the market and made the strategy profitable despite the lower margin.']}],
+  pick:[0,2],
+  over:['A marketing strategy works when product, price, place and promotion are coordinated and based on good research.',
+    'By 2025 a small pack, a "$15" price, pharmacies and local advertising all suited the same target shoppers.',
+    'Revenue rose by 79% in one year, from "$4.16m" to "$7.44m".',
+    'GL reached this only after two years of trial and error, because research came last, not first.',
+    'It spent $4.0m on promotion in 2023 and 2024 for almost no return.',
+    'The "$10m" objective was missed by $2.56m, and rivals had time to respond.',
+    'The final coordinated mix was right, but the strategy took too long to become one.'],
+  con:['GL’s marketing strategy was partly successful: it became profitable but missed its sales objective.',
+    'The pan-global entry was weak, but it was low cost and taught GL that income was the barrier.',
+    'The adapted 2025 mix raised contribution less promotion from a "$0.18m" shortfall to "$1.36m", so GL now has a strategy that works.',
+    'Whether growth continues. If sales of the small pack keep rising, GL could reach "$10m" soon after 2025 and look successful.']},
+
+{ id:'trailmate', unit:2, cmd:'Advise', name:'TrailMate (TM)', what:'Maker of premium walking boots',
+  q:'Advise TM’s marketing director on a marketing strategy to increase annual revenue from $24m to $30m by 2029.',
+  story:[
+    ['Today','TM sells 200 000 pairs of boots a year at $120. Its boots are known for lasting many years. A rival has just cut its price by 15%.'],
+    ['Customers','Only 11% of TM’s sales are to people under 30, but walking holidays in this age group grow by 12% a year. Incomes are forecast to rise by 2% a year.'],
+    ['Promotion','The promotion budget is $3m a year and 70% is spent on television.'],
+    ['Place','85% of sales are through shops, which keep 40% of the retail price. The other 15% are through TM’s website.'],
+    ['New product','TM could launch a light trail shoe at $95. Development would cost $2.5m. In test marketing with 400 people under 30, 62% said they would buy it.']],
+  head:['Elasticity of demand for TM boots','Value'],
+  rows:[['Price elasticity','−0.6'],['Income elasticity','+1.8'],['Promotional elasticity: social media','+1.6'],['Promotional elasticity: television','+0.3']],
+  trap:'Use the elasticity numbers to make a decision. Defining them is not enough.',
+  intro:['Marketing strategy = a long-term plan that coordinates the marketing mix to meet marketing objectives, here a 25% rise in revenue. Elasticity measures how demand responds to a change such as price or promotion.',
+         'TM should launch the trail shoe and promote it through social media. A price rise is only a small extra.'],
+  el:[
+   {n:'New product: the trail shoe',p:[
+    'Product development creates new products to meet changing customer needs and extends a brand’s life.',
+    'Under-30s are only "11%" of sales, but their walking holidays grow by "12%" a year, and "62%" in the test would buy.',
+    'About 63 000 pairs at "$95" would add the whole $6m that TM needs.',
+    'People often say they will buy but do not, and only "400" people were asked.',
+    'TM could spend "$2.5m" on development and sell far fewer than 63 000 pairs.',
+    'A cheaper shoe could also take sales from the "$120" boots and weaken the premium image.',
+    'The best source of growth, as it is the only option large enough to reach "$30m", but it needs more testing.']},
+   {n:'Move promotion to social media',p:[
+    'Promotional elasticity shows how demand responds to promotional spending. Above 1 means demand responds strongly.',
+    'A 10% rise in social media spending should raise demand by about 16%, but only 3% for television.',
+    'Moving part of the $2.1m television budget raises sales without a bigger budget, and reaches under-30s.',
+    'Elasticities use past data, and the effect may fall as TM spends more on social media.',
+    'Older buyers, who are most of TM’s customers, may see fewer adverts if television is cut sharply.',
+    'Boot sales could drop while new customers are still being won.',
+    'TM should move the budget in stages. It is low cost and makes the new product more likely to succeed.']},
+   {n:'Raise the price of boots by 5%',p:[
+    'If demand is price inelastic, a price rise increases revenue because few customers are lost.',
+    'With PED of "−0.6", a 5% rise to $126 would cut sales by only 3%, to 194 000 pairs.',
+    'Revenue would reach about $24.4m, with fewer boots to make, so profit improves.',
+    'That adds only about $0.4m of the $6m needed.',
+    'A rival has just cut its price by "15%", so demand may be more elastic than past data shows.',
+    'TM could lose more than 3% of its sales, and shops may give more space to the rival.',
+    'Useful for profit, but far too small and risky to be the centre of the strategy.']}],
+  pick:[0,1],
+  over:['A marketing strategy must coordinate the mix so that each part supports the same target market.',
+    'The shoe is aimed at under-30s, and social media is where TM’s promotion works best, at "+1.6".',
+    'Selling the shoe on TM’s website avoids the "40%" kept by shops, so more profit is made on each pair.',
+    'TM’s brand stands for boots that last for years, and its experience is with older customers.',
+    'A mixed message could confuse buyers: is TM a premium boot maker or a cheaper youth brand?',
+    'Boot sales of "$24m", still the core of the business, could be damaged.',
+    'The strategy is well coordinated if TM keeps the boots premium and gives the shoe its own clear image.'],
+  con:['TM should launch the trail shoe for under-30s, promoted by social media and sold mainly online.',
+    'A price rise is easier and safer, but it would add only about $0.4m, not the $6m required.',
+    'It enters a segment growing by "12%" a year, while TM’s present market offers little growth beyond rising incomes.',
+    'Results from a larger test market. If far fewer than "62%" really buy, TM should delay the launch and protect the boots first.']},
+
+{ id:'frostking', unit:3, cmd:'Evaluate', name:'FrostKing (FK)', what:'Refrigerator manufacturer from Country G',
+  q:'Evaluate the effectiveness of FK’s operations strategy between 2021 and 2025.',
+  story:[
+    ['2021','FK makes refrigerators at one factory in Country G and holds large inventories. The objective is to cut unit cost by 20%, from $250 to $200, by 2025 without lowering quality.'],
+    ['2022','FK closes the factory and offshores production to Country H, where wages are 60% lower. 340 workers in Country G are made redundant. Finished goods now take four weeks to reach customers.'],
+    ['2023','FK introduces just-in-time (JIT) inventory management and buys all compressors from one supplier.'],
+    ['2024','A port strike stops compressor deliveries. Production halts for six weeks and 10 000 units are lost. FK starts Kaizen groups, where workers meet weekly to suggest improvements.'],
+    ['2025','FK uses 160 ideas from its Kaizen groups. It adds a second compressor supplier and a small buffer inventory.']],
+  head:['','2021','2023','2025'],
+  rows:[['Unit cost','$250','$205','$198'],['Defective units','2.0%','7.0%','2.5%'],['Average inventory ($m)','9','3','4'],['Capacity utilisation','72%','90%','85%'],['Operating profit ($m)','5.4','8.6','9.1']],
+  trap:'The objective has two halves: lower unit cost and no loss of quality. Judge both.',
+  intro:['Operations strategy = long-term decisions about location, production and quality that support corporate objectives. Lean production aims to cut waste, for example through JIT and Kaizen.',
+         'Mostly effective: FK beat its unit cost target, but took risks with quality and supply on the way.'],
+  el:[
+   {n:'Offshoring to Country H (2022)',p:[
+    'Offshoring moves production to another country, often to gain lower labour costs.',
+    'Wages in Country H are "60%" lower, so labour cost per refrigerator fell sharply.',
+    'Unit cost fell from "$250" to "$205" by 2023, supporting a rise in profit to "$8.6m".',
+    'New workers lacked experience, and FK lost the skills of "340" workers in Country G.',
+    'Defective units rose from "2.0%" to "7.0%", raising the cost of repairs and returns.',
+    'FK’s reputation for quality was at risk, and "four weeks" of shipping slowed its response to customers.',
+    'It gave the biggest cost saving but broke the quality half of the objective until other changes were made.']},
+   {n:'Just-in-time inventory (2023)',p:[
+    'JIT means materials arrive only when needed, so very little inventory is held.',
+    'Average inventory fell from "$9m" to "$3m", releasing $6m of cash and cutting storage costs.',
+    'FK had more working capital and lower unit cost, which helped it move towards "$200".',
+    'JIT depends on reliable suppliers, and FK relied on just one for all its compressors.',
+    'When the port strike came there was no buffer inventory, so production stopped for "six weeks".',
+    '"10 000" units were lost, so customers could turn to rivals and fixed costs were not covered.',
+    'Efficient but fragile. It became suitable only after FK added a second supplier and a small buffer.']},
+   {n:'Kaizen (2024)',p:[
+    'Kaizen is continuous improvement through many small changes suggested by workers.',
+    'Workers who do the job spot causes of waste and faults, and "160" of their ideas were used.',
+    'Defective units fell from "7.0%" to "2.5%" and unit cost fell to "$198".',
+    'It took time away from production every week and needed a culture where workers feel free to speak.',
+    'It could not solve big problems, such as distance from customers or relying on one supplier.',
+    'Defects were still "2.5%", slightly above the "2.0%" of 2021.',
+    'Low cost and highly effective, because it repaired the quality damage caused by offshoring.']}],
+  pick:[0,2],
+  over:['An operations strategy is effective when location, inventory and quality decisions support each other.',
+    'Offshoring cut wage costs, JIT cut inventory, and Kaizen repaired quality, so each dealt with a different cost.',
+    'Unit cost reached "$198", beating the "$200" objective, and operating profit rose from "$5.4m" to "$9.1m".',
+    'The order was poor: quality and supply problems were tackled only after they had done damage.',
+    'FK suffered "7.0%" defects in 2023 and a six-week stop in 2024 that planning could have reduced.',
+    'Customers may trust the brand less, a cost that the table does not show.',
+    'The combined strategy worked by 2025, but better sequencing would have made it safer.'],
+  con:['FK’s operations strategy was effective, because it met the cost objective and almost restored quality.',
+    'Production stopped for "six weeks", but FK learned from it and added a second supplier and a buffer.',
+    'Unit cost fell by 20.8% while defects ended only 0.5 percentage points higher, so the gain was much larger than the loss.',
+    'Future wages and transport costs. If Country H’s wages rise quickly, the main benefit of offshoring could disappear.']},
+
+{ id:'solara', unit:3, cmd:'Advise', name:'Solara Kitchens (SK)', what:'Maker of custom fitted kitchens',
+  q:'Advise SK’s operations director on an operations strategy to meet the forecast increase in demand.',
+  story:[
+    ['Today','SK makes 9 700 kitchens a year. Its maximum capacity is 10 000. Each kitchen is made to the customer’s own design. SK has 220 factory workers.'],
+    ['Demand','Demand is forecast to rise by 25% within two years, to 12 125 kitchens.'],
+    ['Problems','SK takes nine weeks to deliver; rivals take five. 6% of kitchens have a fault. Sales, purchasing and production use separate software, and half of all delays are caused by wrong or late information.'],
+    ['Finance','SK has $7m to invest and does not want to borrow.']],
+  head:['Option','Cost','Capacity after change','Other information'],
+  rows:[['ERP system','$1.8m','10 000','Links all departments; takes 9 months to install'],['Outsource panel cutting','$0.2m','12 500','$14 a panel, against $17 in-house; 20 panels in each kitchen; the supplier also serves a rival'],['Automated production line','$6.0m','14 000','60 jobs lost; takes 18 months to install']],
+  trap:'Check the money: ERP and the automated line together cost $7.8m, more than SK has.',
+  intro:['Operations strategy = long-term decisions about capacity, technology and processes that support corporate objectives. Capacity utilisation = output ÷ maximum output × 100, and SK’s is 97%.',
+         'SK should install ERP and outsource panel cutting now, and automate later when it can afford to.'],
+  el:[
+   {n:'Install an ERP system',p:[
+    'Enterprise resource planning (ERP) links all departments in one database, so everyone uses the same live information.',
+    'It targets the "half" of all delays that come from wrong or late information between departments.',
+    'Delivery could move from "nine weeks" towards rivals’ "five", so SK wins and keeps more orders.',
+    'ERP improves information but adds no capacity: the maximum stays at "10 000" kitchens.',
+    'It costs "$1.8m", takes "9 months" and staff need training, so mistakes may rise at first.',
+    'Alone, SK would still be 2 125 kitchens short of forecast demand.',
+    'Essential for custom kitchens with many different parts, but it must be combined with more capacity.']},
+   {n:'Outsource panel cutting',p:[
+    'Outsourcing uses another business to do part of the production process, which frees capacity quickly.',
+    'Capacity rises to "12 500", enough for the forecast "12 125", for only "$0.2m".',
+    'SK also saves $3 a panel, or $60 a kitchen, which raises its profit margin.',
+    'SK loses control of quality and timing, and the supplier "also serves a rival".',
+    'If panels arrive late or faulty, the "6%" fault rate and nine-week delivery could get worse.',
+    'SK would run at 97% of the new capacity, so there is little room to correct mistakes.',
+    'The best quick answer to rising demand, but a bridge rather than a long-term solution.']},
+   {n:'Automated production line',p:[
+    'Automation replaces labour with capital equipment. It can raise productivity and consistency.',
+    'Capacity rises to "14 000", so forecast demand would use a comfortable 87%.',
+    'Machines cut panels accurately, so faults could fall below "6%" and unit cost falls as output grows.',
+    'It costs "$6.0m" of the "$7m" available and takes "18 months", most of the forecast period.',
+    '"60" of "220" workers lose their jobs, which harms motivation, and custom designs may be harder to automate.',
+    'If demand does not rise by "25%", SK is left with high fixed costs and unused capacity.',
+    'Attractive in the long term, but too risky as the first step.']}],
+  pick:[0,1],
+  over:['An operations strategy should balance capacity, quality, speed and finance, not just raise output.',
+    'Outsourcing gives capacity now, while ERP coordinates orders with the outside supplier.',
+    'For $2.0m SK can meet demand of "12 125" and still keep $5m for later investment.',
+    'Both changes happen together, while the factory is already at 97% of capacity.',
+    'If ERP fails during installation, orders to the supplier could be wrong as well.',
+    'Delivery times could rise above "nine weeks" just as demand grows, pushing customers to rivals.',
+    'The two elements support each other, but SK should install ERP step by step to limit the risk.'],
+  con:['SK should install ERP and outsource panel cutting now, then review automation in two years.',
+    'The automated line gives the most capacity, "14 000", but it uses "$6.0m" before the extra demand is certain.',
+    'This plan solves both problems, capacity and late information, for $2.0m without borrowing.',
+    'Whether demand really grows by "25%". If it grows faster, the outsourcing limit of "12 500" will be reached and SK should automate sooner.']},
+
+{ id:'oakwell', unit:4, cmd:'Evaluate', name:'Oakwell Gyms (OG)', what:'Gym chain, public limited company',
+  q:'Evaluate the effectiveness of OG’s finance strategy between 2021 and 2025.',
+  story:[
+    ['2021','OG has low gearing. The directors’ objective is to double revenue by 2025 while keeping return on capital employed (ROCE) above 12%.'],
+    ['2022','OG borrows $50m at a variable interest rate of 5% to take over FitBox, a rival chain. OG pays out all of its profit as dividends in 2022 and 2023.'],
+    ['2024','The interest rate rises to 8%. OG sells new shares to existing shareholders in a $20m rights issue. It uses $18m to repay loans and keeps $2m as cash. It pays no dividend this year, which keeps $3m in the business. The share price falls by 18%.'],
+    ['2025','OG starts to pay dividends again. FitBox gyms now earn a profit.']],
+  head:['','2021','2023','2025'],
+  rows:[['Revenue ($m)','35','62','76'],['Operating profit ($m)','7.0','10.0','13.7'],['Non-current liabilities ($m)','10','60','42'],['Capital employed ($m)','50','100','105'],['Gearing','20%','60%','40%'],['ROCE','14%','10%','13%'],['Current ratio','1.8','1.1','1.5']],
+  trap:'Don’t just list ratios. Explain why each one changed and what it did to OG.',
+  intro:['Finance strategy = long-term decisions about how a business raises and uses finance to meet its objectives. Gearing shows how much capital employed comes from long-term loans; above 50% is usually seen as high.',
+         'Effective overall: both objectives were met by 2025, but OG took a serious risk with debt in 2022.'],
+  el:[
+   {n:'Loan-financed takeover (2022)',p:[
+    'Loan finance gives a large sum quickly without selling shares, so existing owners keep control.',
+    'The "$50m" loan let OG buy FitBox and grow much faster than by opening its own gyms.',
+    'Revenue rose from "$35m" to "$62m" by 2023 and operating profit from "$7.0m" to "$10.0m".',
+    'Interest must be paid even when profit is low, and OG’s rate was variable.',
+    'Gearing jumped from "20%" to "60%". At "8%", interest on "$60m" would be $4.8m a year, up from $3.0m at "5%".',
+    'ROCE fell to "10%", below the "12%" objective, and the current ratio of "1.1" left OG short of cash.',
+    'It achieved growth, but borrowing so much at a variable rate made OG vulnerable.']},
+   {n:'Rights issue to repay loans (2024)',p:[
+    'A rights issue sells new shares to existing shareholders. It is permanent capital with no interest.',
+    '"$18m" of the "$20m" was used to repay loans, just as the rate reached "8%".',
+    'Gearing fell from "60%" to "40%" and OG saved about $1.4m a year in interest.',
+    'More shares mean each one earns a smaller part of the profit, unless profit rises.',
+    'Shareholders were asked for money in a year with no dividend, and the share price fell by "18%".',
+    'Investors may be less willing to buy shares next time, which limits future finance.',
+    'The most effective decision, because it cut risk at the right time, although shareholders paid the price.']},
+   {n:'No dividend in 2024',p:[
+    'Retained profit is an internal source of finance: it has no interest and does not raise gearing.',
+    'Paying no dividend kept "$3m" in the business when cash was tight.',
+    'It helped the current ratio recover from "1.1" in 2023 to "1.5" in 2025, so OG could pay suppliers on time.',
+    'Shareholders expect income, and a missing dividend can signal financial trouble.',
+    'Some investors sold shares, adding to the "18%" fall in the share price.',
+    'A lower share price makes OG cheaper to take over and new share issues harder.',
+    'A sensible short-term step, but "$3m" was small next to the "$20m" rights issue.']}],
+  pick:[0,1],
+  over:['A finance strategy should match sources of finance to objectives and keep profitability, liquidity and risk in balance.',
+    'Debt paid for fast growth, then equity and retained profit made the business stable again.',
+    'Revenue more than doubled, from "$35m" to "$76m", and ROCE ended at "13%", above "12%".',
+    'The second stage was a reaction to the rise in interest rates, not part of a plan made in 2022.',
+    'OG paid all its profit as dividends in 2022 and 2023, when it could have saved cash or repaid loans.',
+    'It needed help from shareholders in 2024, and the share price fell by "18%".',
+    'The strategy met its objectives, but good results came partly from fixing an earlier mistake.'],
+  con:['OG’s finance strategy was effective, because it met both of its objectives by 2025.',
+    'Gearing of "60%" was dangerous when rates rose, but it was only temporary and fell to "40%".',
+    'Rebalancing debt and equity let OG keep FitBox’s growth while bringing ROCE back to "13%".',
+    'Future interest rates and shareholder confidence. If the share price does not recover, OG will find its next expansion harder to finance.']},
+
+{ id:'kestrel', unit:4, cmd:'Advise', name:'Kestrel Ferries (KF)', what:'Family-owned ferry company, private limited company',
+  q:'Advise KF’s directors on a finance strategy to replace the company’s old ferry.',
+  story:[
+    ['Business','KF is a private limited company. The Kestrel family own 80% of the shares. Its old ferry must be replaced next year. The government plans a carbon tax on diesel ferries from 2029.'],
+    ['Finance today','KF has non-current liabilities of $18m and capital employed of $40m, so gearing is 45%. Its acid test ratio is 0.7. Bank interest rates are 8%.'],
+    ['Sources','A bank will lend up to $20m. An investor offers $12m for new shares, which would give the investor 30% of KF.'],
+    ['Customers','Business customers owe KF money for 62 days on average, although KF’s terms are 30 days. Credit sales are $14.6m a year, or $40 000 a day.']],
+  head:['Investment appraisal','Electric ferry','Diesel ferry'],
+  rows:[['Cost ($m)','20','12'],['Net cash flow, years 1–5 ($m)','4, 6, 8, 8, 8','5, 5, 4, 3, 2'],['Payback period','3 years 3 months','2 years 6 months'],['Net present value at 8% ($m)','6.56','3.69']],
+  trap:'A finance strategy covers what to invest in, how to pay for it and how to manage cash. Not just the ferry choice.',
+  intro:['Finance strategy = long-term decisions about investment, sources of finance and cash that support objectives. Net present value (NPV) is the value today of future net cash flows minus the cost of the investment.',
+         'KF should buy the electric ferry, paid for with $12m of new shares and an $8m loan.'],
+  el:[
+   {n:'Choose the electric ferry (NPV)',p:[
+    'NPV allows for the time value of money: cash received later is worth less than cash today.',
+    'The electric ferry’s NPV is "$6.56m", against "$3.69m" for diesel, so it adds $2.87m more value.',
+    'It also avoids the "2029" carbon tax, so later cash flows are better protected.',
+    'It costs $8m more and pays back in "3 years 3 months", nine months later than diesel.',
+    'With an acid test ratio of only "0.7", KF has little cash if passenger numbers are lower than forecast.',
+    'KF could struggle to pay suppliers and interest in the first two years, when cash flows are lowest.',
+    'The better long-term investment, as long as its finance does not put early cash flow under pressure.']},
+   {n:'Mix of new shares and a loan',p:[
+    'Using both equity and loans balances cost, control and risk.',
+    '"$12m" of shares plus an $8m loan pays the full "$20m" cost of the electric ferry.',
+    'Gearing would be about 43%, not 63% with a "$20m" loan, so interest is $0.64m a year, not $1.6m.',
+    'The investor would own "30%", so the family’s share falls from "80%" to 56%.',
+    'The investor will expect dividends and a say in decisions, which the family may not like.',
+    'Disagreements could slow decisions, and more profit leaves the business each year.',
+    'The safest way to pay: the family still has a majority, and KF avoids dangerous gearing.']},
+   {n:'Improve working capital',p:[
+    'Working capital management means controlling receivables, payables and inventory to keep enough cash.',
+    'Customers pay after "62 days", not "30", so KF is lending them money for free.',
+    'Cutting this to 32 days would release $1.2m (30 days × "$40 000"), raising the "0.7" acid test ratio.',
+    'Business customers may dislike stricter terms.',
+    'Some may move to a rival ferry or ask for a discount to pay early.',
+    'KF could lose part of its "$14.6m" of credit sales just before a big investment.',
+    'Cheap and quick, but $1.2m is small next to "$20m", so it supports the strategy rather than leading it.']}],
+  pick:[0,1],
+  over:['A finance strategy should link the investment, its sources of finance and cash management so that none puts the others at risk.',
+    'A long-life asset is matched with long-term finance: shares never need repaying and the loan is small.',
+    'KF gains the "$6.56m" NPV with gearing close to today’s "45%", so it could still borrow later.',
+    'All the figures depend on forecasts of passengers, costs and an "8%" discount rate.',
+    'If cash flows are lower, the electric ferry’s NPV and payback both get worse.',
+    'KF would have a new shareholder and a new loan, but less cash than planned to pay either.',
+    'The strategy is well balanced, and tighter credit control would give KF a useful safety margin.'],
+  con:['KF should buy the electric ferry using "$12m" of new shares and an $8m loan, and collect customer payments faster.',
+    'The diesel ferry is cheaper and pays back sooner, but its NPV is lower and it faces the "2029" carbon tax.',
+    'It gives the higher return, "$6.56m", while keeping gearing at about 43% and the family in control.',
+    'How reliable the cash flow forecasts are. If passenger numbers may fall, the cheaper diesel ferry would be safer.']}
+];
+
+</script>
+<script>
+{
+const UNITS=['1 Business and its environment','2 Human resource management','3 Marketing','4 Operations management','5 Finance and accounting'];
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const CHAIN=[['Point','one accurate concept'],['This means that…','use a case figure'],['Which leads to…','use a case figure'],['However…','the point against'],['This means that…','use a case figure'],['Which leads to…','use a case figure'],['So it seems…','mini conclusion']];
+const SECS=[
+ {k:'i',t:'1 · Intro',b:[['Key terms','define, with a second fact'],['My two elements','name them'],['Hint at conclusion','your verdict']]},
+ {k:'a',t:'2 · Element 1',b:CHAIN},{k:'b',t:'3 · Element 2',b:CHAIN},
+ {k:'o',t:'4 · Overall strategy',b:CHAIN},
+ {k:'c',t:'5 · Conclusion',b:[['In my opinion…','answer the question'],['Although I said…','cancel the counter'],['My main reason is…','strongest point'],['However, my decision would depend on…','dependent factor']]}];
+const OWN=['Is it a correct business concept that fits this question?','Does it say what the point does to this business, with a case figure?','Does it reach a consequence, such as revenue, cost, profit or the objective?','Is it a real weakness of the same element, not a new topic?','Does it say what the weakness does to this business, with a case figure?','Does it reach a consequence for the business?','Does it judge how good this element was, or would be, for this business?'];
+const TOTAL=28, KEY='p4-bullets-v1';
+let S={}, cur='velo';
+try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const C=()=>CASES.find(c=>c.id===cur);
+const st=id=>S[id]??={a:{},m:{},s:{},e:{}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+const STOP=new Set('that this with from have will would could should their there they them than then also into only more most very such each when which what where while because about after before being been were does make made both some many much even still just over under between them same other'.split(' '));
+const stem=w=>{w=w.toLowerCase().replace(/[’']s$/,'');return /\d/.test(w)?w.replace(/[^\d.%]/g,'').replace(/\.0*$/,''):w.replace(/(ing|ed|es|s|ly)$/,'').replace(/e$/,'')};
+const WORD=/[$−-]?\d[\d.\u00a0]*(?: \d{3}\b)*%?|[A-Za-z][A-Za-z’'-]*/g;
+const good=w=>/\d/.test(w)||(w.length>3&&!STOP.has(w.toLowerCase()));
+const fix=t=>t.replace(/(\d),(?=\d{3})/g,'$1');
+const words=t=>new Set((fix(t).replace(/(\d) (?=\d{3}\b)/g,'$1').match(WORD)||[]).filter(good).map(stem));
+const norm=w=>stem(w.replace(/\s/g,''));
+const hl=(t,mine)=>{let out='',at=0;for(const m of t.matchAll(WORD)){out+=esc(t.slice(at,m.index));at=m.index+m[0].length;out+=good(m[0])&&mine.has(norm(m[0]))?'<mark>'+esc(m[0])+'</mark>':esc(m[0])}return out+esc(t.slice(at))};
+
+const model=(k,n)=>{const c=C(),d=st(cur);
+ if(k==='i')return n===0?c.intro[0]:n===1?'Any two of these: '+c.el.map(e=>e.n).join('; ')+'.':c.intro[1];
+ if(k==='o')return c.over[n]; if(k==='c')return c.con[n];
+ const e=d.e[k]??c.pick[k==='a'?0:1]; return e===9?OWN[n]:c.el[e].p[n]};
+
+function choose(k){ // pick the model element closest to what was typed
+ const c=C(),d=st(cur),mine=words(CHAIN.map((_,n)=>d.a[k+n]||'').join(' ')),other=d.s[k==='a'?'b':'a']?d.e[k==='a'?'b':'a']:-1;
+ const sc=c.el.map((e,i)=>[i===other?-1:[...words(e.n+' '+e.p.join(' '))].filter(w=>mine.has(w)).length,i]).sort((x,y)=>y[0]-x[0]);
+ const def=c.pick.filter(i=>i!==other);
+ return sc[0][0]>1?sc[0][1]:(def.includes(c.pick[k==='a'?0:1])?c.pick[k==='a'?0:1]:def[0])}
+
+function count(id){const m=st(id).m;return Object.values(m).filter(v=>v===1).length}
+function nav(){$('#pick').innerHTML=UNITS.map((u,i)=>`<div><h2>${u}</h2>${CASES.filter(c=>c.unit===i).map(c=>{const n=count(c.id),any=Object.keys(st(c.id).s).length,typed=Object.values(st(c.id).a).some(Boolean);return `<button data-go="${c.id}" aria-current="${c.id===cur}">${c.name}<small>${c.cmd} · ${any?n+' of '+TOTAL+' hit':typed?'started':'not started'}</small></button>`}).join('')}</div>`).join('')}
+
+function show(){const c=C();
+ $('#case').innerHTML=`<p class="who"><b>${c.name}</b> · ${c.what}</p><h2 id="q">${c.q} [20]</h2><details open><summary>Case study</summary><dl id="story">${c.story.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><div class="scroll"><table><thead><tr>${c.head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${c.rows.map(r=>`<tr>${r.map((x,i)=>i?`<td>${x}</td>`:`<th>${x}</th>`).join('')}</tr>`).join('')}</tbody></table></div><p class="made">Invented business, written for practice. Figures in brackets in a row of profits are losses.</p></details>`;
+ $('#plan').innerHTML=SECS.map(s=>`<div class="sec" id="s-${s.k}"><div class="top"><h3>${s.t}</h3><span class="cnt"></span></div><div class="cmp" hidden></div>${s.b.map(([l,h],n)=>`<div class="box${s.b===CHAIN&&n===3?' but':''}"><label for="t-${s.k}${n}">${l}<small>${h}</small></label><textarea id="t-${s.k}${n}" data-k="${s.k}${n}" rows="1"></textarea><div class="ans" id="m-${s.k}${n}" hidden></div></div>`).join('')}<p class="note" hidden></p><button data-check="${s.k}">Check this section</button></div>`).join('')+'<div id="res" hidden></div>';
+ for(const t of document.querySelectorAll('textarea'))t.value=st(cur).a[t.dataset.k]||'';
+ SECS.forEach(s=>paint(s.k));nav();res()}
+
+function paint(k){const d=st(cur),c=C(),sec=SECS.find(s=>s.k===k),el=$('#s-'+k),on=!!d.s[k];
+ const isEl=k==='a'||k==='b',cmp=el.querySelector('.cmp');cmp.hidden=!(on&&isEl);
+ if(on&&isEl)cmp.innerHTML=`<label for="e-${k}">Compare with</label><select id="e-${k}" data-el="${k}">${c.el.map((e,i)=>`<option value="${i}"${d.e[k]===i?' selected':''}>${e.n}</option>`).join('')}<option value="9"${d.e[k]===9?' selected':''}>My element isn’t listed</option></select>`;
+ sec.b.forEach((_,n)=>{const id=k+n,a=$('#m-'+id),mine=d.a[id]||'',v=d.m[id];a.hidden=!on;if(!on)return;
+  a.className='ans '+(v===1?'y':v===0?'n':'');
+  const chain=k==='a'||k==='b'||k==='o',need=chain&&[1,2,4,5].includes(n)&&mine.trim()&&!/\d/.test(mine);
+  a.innerHTML=`<div>${isEl&&d.e[k]===9?esc(model(k,n)):hl(model(k,n),words(mine))}</div><div class="tick"><button class="yes" data-m="${id}" data-v="1" aria-pressed="${v===1}">Hit</button><button class="no" data-m="${id}" data-v="0" aria-pressed="${v===0}">Missed</button></div>${need?'<div class="fig">No case figure in your bullet. Could you add one?</div>':''}`});
+ const note=el.querySelector('.note');note.hidden=!on||!(k==='i'||k==='c');
+ note.textContent=k==='i'?'Watch out: '+c.trap:'A different verdict can score just as well if your own points support it.';
+ const h=sec.b.filter((_,n)=>d.m[k+n]===1).length;el.querySelector('.cnt').textContent=on?h+' of '+sec.b.length+' hit':'';
+ el.querySelector('[data-check]').hidden=on}
+
+function check(k){const d=st(cur);if(d.s[k])return;if(k==='a'||k==='b')d.e[k]=choose(k);d.s[k]=1;
+ SECS.find(s=>s.k===k).b.forEach((_,n)=>{if(!(d.a[k+n]||'').trim())d.m[k+n]=0});paint(k)}
+const labelOf=id=>{const s=SECS.find(s=>s.k===id[0]);return s.t.replace(/^\d · /,'')+', '+s.b[+id[1]][0].replace('…','')};
+function res(){const d=st(cur),done=SECS.filter(s=>d.s[s.k]).length,r=$('#res');
+ const typed=Object.values(d.a).filter(x=>x.trim()).length;
+ $('#score').textContent=done?count(cur)+' of '+TOTAL+' hit':typed+' of '+TOTAL+' boxes filled';
+ $('#all').hidden=done===SECS.length;r.hidden=done<SECS.length;if(r.hidden)return;
+ const left=SECS.flatMap(s=>s.b.map((_,n)=>s.k+n)).filter(id=>d.m[id]===undefined).length,miss=SECS.flatMap(s=>s.b.map((_,n)=>s.k+n)).filter(id=>d.m[id]===0);
+ r.innerHTML=`<h3>${left?`${left} box${left>1?'es':''} still to mark as hit or missed`:`You hit ${count(cur)} of ${TOTAL} key points`}</h3>${SECS.map(s=>{const h=s.b.filter((_,n)=>d.m[s.k+n]===1).length;return `<div class="row"><span>${s.t.replace(/^\d · /,'')}</span><div class="bar"><i style="width:${h/s.b.length*100}%"></i></div><b>${h}/${s.b.length}</b></div>`}).join('')}${miss.length?`<h4>Points to learn from this case</h4><ul>${miss.map(id=>`<li><b>${labelOf(id)}:</b> ${esc(model(id[0],+id[1]))}</li>`).join('')}</ul>`:''}<p class="made">This counts key points. It is not a mark out of 20.</p>`}
+
+function go(id,push){if(!CASES.some(c=>c.id===id))return;cur=id;if(push&&location.hash!=='#'+id)location.hash=id;arm=0;$('#reset').textContent='Start again';show()}
+let arm=0;
+document.addEventListener('input',e=>{const k=e.target.dataset?.k;if(!k)return;const d=st(cur);d.a[k]=e.target.value;save();res()});
+document.addEventListener('change',e=>{const k=e.target.dataset?.el;if(k){const d=st(cur);d.e[k]=+e.target.value;for(let n=0;n<7;n++)(d.a[k+n]||'').trim()?delete d.m[k+n]:d.m[k+n]=0;save();paint(k);res();nav();$('#e-'+k).focus()}else if(e.target.dataset?.k){const s=e.target.dataset.k[0];if(st(cur).s[s])paint(s)}});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=st(cur);
+ if(b.id!=='reset'&&arm){arm=0;$('#reset').textContent='Start again'}
+ if(b.dataset.go){go(b.dataset.go,true);$('main').scrollIntoView()}
+ else if(b.dataset.check){check(b.dataset.check);save();res();nav()}
+ else if(b.dataset.m){const id=b.dataset.m,v=+b.dataset.v;d.m[id]=v;save();paint(id[0]);res();nav();document.querySelector(`[data-m="${id}"][data-v="${v}"]`).focus({preventScroll:true})}
+ else if(b.id==='all'){SECS.forEach(s=>check(s.k));save();res();nav();$('#s-i').scrollIntoView()}
+ else if(b.id==='reset'){if(!arm){arm=1;b.textContent='Clear this case?'}else{arm=0;b.textContent='Start again';S[cur]={a:{},m:{},s:{},e:{}};save();show();$('main').scrollIntoView()}}
+ else if(b.id==='copy'){const c=C(),t=`${c.name}\n${c.q} [20]\n\n`+SECS.map(s=>s.t+'\n'+s.b.map(([l],n)=>`- ${l} ${d.a[s.k+n]||'(blank)'}${d.m[s.k+n]===1?' [hit]':d.m[s.k+n]===0?' [missed]':''}`).join('\n')).join('\n\n');
+  const say=x=>{b.textContent=x;setTimeout(()=>b.textContent='Copy my plan',2000)};
+  try{navigator.clipboard.writeText(t).then(()=>say('Copied'),()=>say('Copy was blocked'))}catch(_){say('Copy was blocked')}}});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==cur)go(h)});
+const start=x=>{if(x?.S)S=x.S;const h=location.hash.slice(1);go(x?.cur||(CASES.some(c=>c.id===h)?h:cur))};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,cur}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body></html>
